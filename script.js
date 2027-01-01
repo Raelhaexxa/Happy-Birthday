@@ -9,7 +9,7 @@ function updateCountdown() {
 
     if (difference <= 0) {
         document.getElementById("countdown").innerHTML =
-            "Happy Birthday, Nice! ❤️";
+            "";
         return;
     }
 
